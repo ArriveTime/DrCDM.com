@@ -49,14 +49,14 @@
             backdrop-filter: blur(8px);
         }
     </style>
-</head>
+<meta name="description" content="Independent coastal Orange County medical, dental and aesthetic discovery directory. Find provider resources and check professional credentials."><link rel="canonical" href="https://drcdm.com/"><style>body.large-text *{font-size: max(1rem, 1em)} body.high-contrast{filter:contrast(1.35)} a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d4af37;outline-offset:3px}@media print{header,footer,button{display:none!important}}</style></head>
 <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
 
     <!-- Top Announcement Bar -->
     <div class="bg-slate-900 text-slate-200 text-xs sm:text-sm py-2 px-4 text-center border-b border-slate-800">
         <div class="max-w-7xl mx-auto flex items-center justify-center gap-2">
             <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span><strong>100% Private Directory:</strong> No forms, no registration, and zero data tracking. Direct connection to local doctors.</span>
+            <span><strong>Independent Directory:</strong> No patient forms or registration. Explore independent provider resources.</span>
         </div>
     </div>
 
@@ -66,7 +66,7 @@
             <!-- Brand Logo -->
             <a href="#" class="flex items-center gap-3 group">
                 <div class="w-10 h-10 rounded-xl bg-coastal-900 text-sand-500 flex items-center justify-center font-bold text-xl shadow-md group-hover:bg-coastal-800 transition">
-                    <i class="fa-solid fa-user-doctor"></i>
+                    CDM
                 </div>
                 <div>
                     <span class="text-2xl font-extrabold tracking-tight text-coastal-900">DrCDM<span class="text-sand-500">.com</span></span>
@@ -109,7 +109,7 @@
                 Healthcare, Aesthetic & Surgery Directory for <span class="text-transparent bg-clip-text bg-gradient-to-r from-sand-500 to-amber-200">Corona del Mar</span>
             </h1>
             <p class="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                Direct connections to premier plastic surgeons, dermatologists, concierge physicians, boutique medical spas, and hair restoration centers across Corona del Mar, Newport Beach, and Laguna Beach.
+                Direct connections to plastic surgeons, dermatologists, concierge physicians, boutique medical spas, and hair restoration centers across Corona del Mar, Newport Beach, and Laguna Beach.
             </p>
 
             <!-- Quick Jump Category Navigation Buttons -->
@@ -146,24 +146,16 @@
                 <p class="text-xs sm:text-sm text-slate-500">Select a region to focus on specific healthcare corridors along the Gold Coast.</p>
             </div>
 
-            <div class="flex flex-wrap gap-2 w-full md:w-auto" id="areaTabs">
-                <button class="area-btn active bg-coastal-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow transition" data-area="all">
-                    All Regions
-                </button>
-                <button class="area-btn bg-slate-100 text-slate-700 hover:bg-slate-200 text-xs font-semibold px-4 py-2.5 rounded-xl transition" data-area="Corona del Mar">
-                    Corona del Mar
-                </button>
-                <button class="area-btn bg-slate-100 text-slate-700 hover:bg-slate-200 text-xs font-semibold px-4 py-2.5 rounded-xl transition" data-area="Newport Beach">
-                    Newport Beach
-                </button>
-                <button class="area-btn bg-slate-100 text-slate-700 hover:bg-slate-200 text-xs font-semibold px-4 py-2.5 rounded-xl transition" data-area="Laguna Beach">
-                    Laguna Beach
-                </button>
-            </div>
+            <div class="flex flex-wrap gap-2" id="areaTabs"></div>
         </div>
 
         <!-- Categorized Listings Container -->
-        <div id="categorizedListings" class="space-y-16">
+        <section class="bg-white rounded-2xl p-6 shadow mb-8" aria-label="Search directory">
+<h2 class="text-2xl font-bold mb-4">Find a healthcare provider</h2>
+<p class="mb-4">Search independent provider directories and map results. These are discovery links, not verified individual listings or recommendations.</p>
+<div class="grid md:grid-cols-3 gap-3"><label>Doctor, practice or procedure<input id="query" class="block w-full border rounded p-3" placeholder="e.g. dental implants"></label><label>Specialty<select id="specialty" class="block w-full border rounded p-3"></select></label><label>City or ZIP<input id="city" class="block w-full border rounded p-3" value="Corona del Mar" list="cities"><datalist id="cities"></datalist></label></div>
+<div class="flex flex-wrap gap-3 mt-4"><button id="find" class="bg-coastal-900 text-white rounded p-3">Find providers</button><button id="gps" class="border rounded p-3">Use my location</button><button id="reset" class="border rounded p-3">Reset</button></div><p id="status" role="status" class="mt-3"></p><div id="results" class="grid md:grid-cols-2 gap-3 mt-3"></div></section>
+<div id="categorizedListings" class="space-y-16">
             <!-- Dynamically populates distinct category blocks -->
         </div>
 
@@ -174,9 +166,9 @@
                     <i class="fa-solid fa-shield-halved"></i>
                     <span>Direct Utility Model</span>
                 </div>
-                <h3 class="text-2xl sm:text-4xl font-extrabold mb-4 text-white">Pure Direct Medical Directory. Zero Data Harvesting.</h3>
+                <h3 class="text-2xl sm:text-4xl font-extrabold mb-4 text-white">Direct Medical Discovery. No Patient Lead Collection.</h3>
                 <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-8 font-light">
-                    Unlike third-party lead generation portals that require contact forms, sell your private medical details, or redirect you through call centers, <strong>DrCDM.com</strong> provides an open, frictionless experience. Get direct phone numbers and official doctor websites instantly.
+                    Unlike third-party lead generation portals that require contact forms, sell your private medical details, or redirect you through call centers, <strong>DrCDM.com</strong> provides an open, frictionless experience. Find provider websites and independently confirm contact details.
                 </p>
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-xs sm:text-sm">
                     <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-md">
@@ -186,18 +178,21 @@
                     </div>
                     <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-md">
                         <i class="fa-solid fa-shield text-sand-500 text-lg mb-2 block"></i>
-                        <span class="font-bold text-white block mb-1">100% Private</span>
-                        <span class="text-slate-400">Zero tracking, cookies, or personal health storage.</span>
+                        <span class="font-bold text-white block mb-1">No Patient Accounts</span>
+                        <span class="text-slate-400">No patient records collected by this directory. External services have their own privacy policies.</span>
                     </div>
                     <div class="bg-white/5 border border-white/10 p-4 rounded-xl backdrop-blur-md">
                         <i class="fa-solid fa-phone-volume text-sand-500 text-lg mb-2 block"></i>
                         <span class="font-bold text-white block mb-1">Direct Calling</span>
-                        <span class="text-slate-400">Tap to dial official practice receptionist lines.</span>
+                        <span class="text-slate-400">Confirm telephone numbers on official practice websites.</span>
                     </div>
                 </div>
             </div>
         </section>
 
+<section class="mt-12 bg-white rounded-2xl p-6 shadow" id="verification"><h2 class="text-2xl font-bold mb-4">Credential verification & education</h2><div id="resources" class="grid md:grid-cols-3 gap-3"></div></section>
+<section class="mt-12 bg-white rounded-2xl p-6 shadow"><h2 class="text-2xl font-bold">Consultation preparation</h2><p class="my-3">General questions to discuss with a qualified provider. Do not enter medical records or personal health information.</p><div id="checklist" class="space-y-3"></div><button onclick="window.print()" class="mt-4 border rounded p-3">Print checklist</button><h3 class="font-bold mt-6">Daily education</h3><p id="daily" class="my-3"></p><a class="underline" href="https://medlineplus.gov/" target="_blank" rel="noopener noreferrer">Explore MedlinePlus</a></section>
+<section class="mt-12 bg-white rounded-2xl p-6 shadow"><h2 class="text-2xl font-bold">Accessibility & privacy</h2><button id="large" class="border rounded p-3">Larger text</button> <button id="contrast" class="border rounded p-3">High contrast</button><p class="mt-3">Searches are sent to external providers only when you open their links. Location is optional and used to prepare a map search. Hosting and external resources may process technical information. No patient accounts or medical records are collected.</p></section>
     </main>
 
     <!-- Footer Disclaimers -->
@@ -206,7 +201,7 @@
             <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-800 pb-6">
                 <div class="flex items-center gap-2">
                     <div class="w-8 h-8 rounded-lg bg-coastal-800 text-sand-500 flex items-center justify-center font-bold text-base">
-                        <i class="fa-solid fa-user-doctor"></i>
+                        CDM
                     </div>
                     <span class="text-xl font-bold text-white">DrCDM<span class="text-sand-500">.com</span></span>
                 </div>
@@ -232,677 +227,17 @@
         </div>
     </footer>
 
-    <!-- JavaScript Data & Logic -->
-    <script>
-        // Expanded Comprehensive Coastal Directory Dataset (40+ Practices)
-        const doctorsData = [
-            // --- PLASTIC & COSMETIC SURGERY (Ranked First) ---
-            {
-                id: "surg-1",
-                name: "Corona del Mar Plastic Surgery Institute",
-                doctor: "Dr. Richard Higgins, MD, FACS",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Corona del Mar",
-                address: "2801 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-0142",
-                website: "https://www.cdmplasticsurgery.com",
-                tags: ["Rhinoplasty", "Facelift", "Breast Augmentation", "Body Contouring"],
-                featured: true
-            },
-            {
-                id: "surg-2",
-                name: "Fashion Island Plastic & Reconstructive Surgery",
-                doctor: "Dr. Jeffrey Miller, MD",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Newport Beach",
-                address: "400 Newport Center Dr, Newport Beach, CA 92660",
-                phone: "(949) 555-0377",
-                website: "https://www.fashionislandsurgery.com",
-                tags: ["Mommy Makeover", "Blepharoplasty", "Liposuction", "Tummy Tuck"]
-            },
-            {
-                id: "surg-3",
-                name: "Laguna Oceanfront Aesthetic Surgery",
-                doctor: "Dr. Catherine DuBois, MD",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Laguna Beach",
-                address: "490 S Coast Hwy, Laguna Beach, CA 92651",
-                phone: "(949) 555-0844",
-                website: "https://www.lagunaoceanfrontplasticsurgery.com",
-                tags: ["Deep Plane Facelift", "Nasal Reconstruction", "Neck Lift"]
-            },
-            {
-                id: "surg-4",
-                name: "Newport Beach Facial Plastic Surgery",
-                doctor: "Dr. Harrison Forde, MD",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Newport Beach",
-                address: "1441 Avocado Ave, Newport Beach, CA 92660",
-                phone: "(949) 555-0911",
-                website: "https://www.newportfacialplastics.com",
-                tags: ["Custom Rhinoplasty", "Chin Implants", "Endoscopic Brow Lift"]
-            },
-            {
-                id: "surg-5",
-                name: "CdM Coastal Body Contouring Center",
-                doctor: "Dr. Sandra Bennett, MD, FACS",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Corona del Mar",
-                address: "3500 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-2101",
-                website: "https://www.cdmbodycontouring.com",
-                tags: ["HD Liposuction", "BodyTite", "Breast Revision", "Brazilian Butt Lift"]
-            },
-            {
-                id: "surg-6",
-                name: "Newport Harbor Cosmetic Surgery Clinic",
-                doctor: "Dr. Christopher Vance, MD",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Newport Beach",
-                address: "360 San Miguel Dr, Newport Beach, CA 92660",
-                phone: "(949) 555-2102",
-                website: "https://www.newportharborsurgery.com",
-                tags: ["Facial Rejuvenation", "Breast Lift", "Abdominoplasty"]
-            },
-            {
-                id: "surg-7",
-                name: "Laguna Beach Plastic & Aesthetic Surgery",
-                doctor: "Dr. Jonathan Ross, MD",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Laguna Beach",
-                address: "265 Ocean Ave, Laguna Beach, CA 92651",
-                phone: "(949) 555-2103",
-                website: "https://www.lagunabeachplastics.com",
-                tags: ["Natural Facelift", "Eyelid Surgery", "Mini Tummy Tuck"]
-            },
-            {
-                id: "surg-8",
-                name: "Pacific Coast Facial Surgery Center",
-                doctor: "Dr. Marcus Sterling, MD",
-                specialty: "Plastic Surgery",
-                categoryAnchor: "cat-surgery",
-                categoryTitle: "Plastic & Cosmetic Surgery",
-                categoryIcon: "fa-user-doctor",
-                area: "Corona del Mar",
-                address: "2200 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-2104",
-                website: "https://www.pchfacialsurgery.com",
-                tags: ["Revision Rhinoplasty", "Otoplasty", "Neck Liposuction"]
-            },
-
-            // --- DERMATOLOGY & MEDSPAS ---
-            {
-                id: "derm-1",
-                name: "Newport Beach Dermatology & Laser Center",
-                doctor: "Dr. Elena Rostova, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Newport Beach",
-                address: "1401 Avocado Ave, Newport Beach, CA 92660",
-                phone: "(949) 555-0199",
-                website: "https://www.newportdermatology.com",
-                tags: ["Botox & Fillers", "Laser Resurfacing", "Mohs Surgery", "Acne Care"],
-                featured: true
-            },
-            {
-                id: "derm-2",
-                name: "Laguna Coastal Dermatology & Skin Spa",
-                doctor: "Dr. Nathan Choi, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Laguna Beach",
-                address: "31852 Coast Hwy, Laguna Beach, CA 92651",
-                phone: "(949) 555-0588",
-                website: "https://www.lagunacoastaldermatology.com",
-                tags: ["HydraFacial", "CoolSculpting", "Skin Cancer Checks", "Microneedling"]
-            },
-            {
-                id: "derm-3",
-                name: "Corona del Mar Aesthetic MedSpa",
-                doctor: "Dr. Victoria Thorne, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Corona del Mar",
-                address: "2345 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-0955",
-                website: "https://www.cdmaestheticmedspa.com",
-                tags: ["Sculptra", "IPL Photofacial", "Laser Hair Removal", "Morpheus8"]
-            },
-            {
-                id: "derm-4",
-                name: "Fashion Island Skin & Dermatology",
-                doctor: "Dr. Robert Vance, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Newport Beach",
-                address: "500 Newport Center Dr, Newport Beach, CA 92660",
-                phone: "(949) 555-1011",
-                website: "https://www.fashionislandskinderm.com",
-                tags: ["Picosure Laser", "Dermal Fillers", "Rosacea Treatments"]
-            },
-            {
-                id: "derm-5",
-                name: "CdM Village Dermatology & Laser",
-                doctor: "Dr. Amanda Wright, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Corona del Mar",
-                address: "2905 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-2201",
-                website: "https://www.cdmvillagederm.com",
-                tags: ["Fraxel Laser", "Botox Cosmetic", "Chemical Peels"]
-            },
-            {
-                id: "derm-6",
-                name: "Newport Center Medical Spa",
-                doctor: "Dr. Michael Chang, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Newport Beach",
-                address: "1501 Avocado Ave, Newport Beach, CA 92660",
-                phone: "(949) 555-2202",
-                website: "https://www.newportcentermedspa.com",
-                tags: ["KyBella", "EmSculpt Neo", "Laser Skin Resurfacing"]
-            },
-            {
-                id: "derm-7",
-                name: "Laguna Beach Skin & Laser Institute",
-                doctor: "Dr. Sophia Lauren, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Laguna Beach",
-                address: "500 S Coast Hwy, Laguna Beach, CA 92651",
-                phone: "(949) 555-2203",
-                website: "https://www.lagunaskininstitute.com",
-                tags: ["Sun Damage Care", "Skin Tightening", "Botox"]
-            },
-            {
-                id: "derm-8",
-                name: "Ocean View Aesthetic Dermatology",
-                doctor: "Dr. David Miller, MD",
-                specialty: "Dermatology & MedSpas",
-                categoryAnchor: "cat-derm",
-                categoryTitle: "Dermatology & Medical Spas",
-                categoryIcon: "fa-sparkles",
-                area: "Corona del Mar",
-                address: "3201 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-2204",
-                website: "https://www.oceanviewderm.com",
-                tags: ["Radiesse", "Laser Tattoo Removal", "Melasma Treatment"]
-            },
-
-            // --- CONCIERGE MEDICINE & LONGEVITY ---
-            {
-                id: "conc-1",
-                name: "Corona del Mar Concierge Internal Medicine",
-                doctor: "Dr. Katherine Hayes, MD",
-                specialty: "Concierge Medicine",
-                categoryAnchor: "cat-concierge",
-                categoryTitle: "Concierge Medicine & Longevity",
-                categoryIcon: "fa-heart-pulse",
-                area: "Corona del Mar",
-                address: "3417 Ocean Blvd, Corona del Mar, CA 92625",
-                phone: "(949) 555-0422",
-                website: "https://www.cdmconciergemedicine.com",
-                tags: ["Executive Health", "Longevity Screening", "24/7 Physician Access"],
-                featured: true
-            },
-            {
-                id: "conc-2",
-                name: "Newport Beach Executive Health & Anti-Aging",
-                doctor: "Dr. Jonathan Ross, MD",
-                specialty: "Concierge Medicine",
-                categoryAnchor: "cat-concierge",
-                categoryTitle: "Concierge Medicine & Longevity",
-                categoryIcon: "fa-heart-pulse",
-                area: "Newport Beach",
-                address: "1601 Avocado Ave, Newport Beach, CA 92660",
-                phone: "(949) 555-1355",
-                website: "https://www.newportexecutivehealth.com",
-                tags: ["Hormone Replacement", "Genetic Profiling", "Preventive Cardiology"]
-            },
-            {
-                id: "conc-3",
-                name: "Laguna Beach Integrative Medicine",
-                doctor: "Dr. Rebecca Vance, MD",
-                specialty: "Concierge Medicine",
-                categoryAnchor: "cat-concierge",
-                categoryTitle: "Concierge Medicine & Longevity",
-                categoryIcon: "fa-heart-pulse",
-                area: "Laguna Beach",
-                address: "1088 Eagle Rock Way, Laguna Beach, CA 92651",
-                phone: "(949) 555-1477",
-                website: "https://www.lagunaintegrativemed.com",
-                tags: ["Holistic Wellness", "Functional Medicine", "Peptide Therapy"]
-            },
-            {
-                id: "conc-4",
-                name: "CdM Private Physician & Longevity Hub",
-                doctor: "Dr. Steven Patel, MD",
-                specialty: "Concierge Medicine",
-                categoryAnchor: "cat-concierge",
-                categoryTitle: "Concierge Medicine & Longevity",
-                categoryIcon: "fa-heart-pulse",
-                area: "Corona del Mar",
-                address: "2600 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-2301",
-                website: "https://www.cdmprivatephysician.com",
-                tags: ["Direct Primary Care", "House Calls", "Metabolic Health"]
-            },
-            {
-                id: "conc-5",
-                name: "Fashion Island Concierge Medical Group",
-                doctor: "Dr. Elizabeth Warren, MD",
-                specialty: "Concierge Medicine",
-                categoryAnchor: "cat-concierge",
-                categoryTitle: "Concierge Medicine & Longevity",
-                categoryIcon: "fa-heart-pulse",
-                area: "Newport Beach",
-                address: "520 Newport Center Dr, Newport Beach, CA 92660",
-                phone: "(949) 555-2302",
-                website: "https://www.fashionislandconcierge.com",
-                tags: ["Comprehensive Annual Physicals", "Travel Medicine", "IV Infusion"]
-            },
-
-            // --- COSMETIC DENTISTRY & SMILE DESIGN ---
-            {
-                id: "dent-1",
-                name: "CdM Aesthetic Dentistry & Smile Design",
-                doctor: "Dr. Bradley Thorne, DDS",
-                specialty: "Cosmetic Dentistry",
-                categoryAnchor: "cat-dental",
-                categoryTitle: "Cosmetic Dentistry & Smile Design",
-                categoryIcon: "fa-tooth",
-                area: "Corona del Mar",
-                address: "2415 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-0112",
-                website: "https://www.cdmsmiledesign.com",
-                tags: ["Porcelain Veneers", "Smile Makeover", "Zoom Whitening", "Implants"],
-                featured: true
-            },
-            {
-                id: "dent-2",
-                name: "Newport Coastal Dental Group",
-                doctor: "Dr. Amanda Blake, DDS",
-                specialty: "Cosmetic Dentistry",
-                categoryAnchor: "cat-dental",
-                categoryTitle: "Cosmetic Dentistry & Smile Design",
-                categoryIcon: "fa-tooth",
-                area: "Newport Beach",
-                address: "180 Newport Center Dr, Newport Beach, CA 92660",
-                phone: "(949) 555-1122",
-                website: "https://www.newportcoastaldental.com",
-                tags: ["Invisalign", "Full Mouth Reconstruction", "Sedation Dentistry"]
-            },
-            {
-                id: "dent-3",
-                name: "Laguna Village Cosmetic Dentistry",
-                doctor: "Dr. Christopher Hayes, DDS",
-                specialty: "Cosmetic Dentistry",
-                categoryAnchor: "cat-dental",
-                categoryTitle: "Cosmetic Dentistry & Smile Design",
-                categoryIcon: "fa-tooth",
-                area: "Laguna Beach",
-                address: "265 Ocean Ave, Laguna Beach, CA 92651",
-                phone: "(949) 555-1244",
-                website: "https://www.lagunavillagedental.com",
-                tags: ["Laser Dentistry", "Dental Implants", "Metal-Free Crowns"]
-            },
-            {
-                id: "dent-4",
-                name: "Corona del Mar Dental Studio",
-                doctor: "Dr. Nicole Vance, DDS",
-                specialty: "Cosmetic Dentistry",
-                categoryAnchor: "cat-dental",
-                categoryTitle: "Cosmetic Dentistry & Smile Design",
-                categoryIcon: "fa-tooth",
-                area: "Corona del Mar",
-                address: "3000 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-2401",
-                website: "https://www.cdmdentalstudio.com",
-                tags: ["Ultra-Thin Veneers", "Teeth Whitening", "Gum Contouring"]
-            },
-            {
-                id: "dent-5",
-                name: "Newport Beach Implant & Cosmetic Dentistry",
-                doctor: "Dr. Robert Sterling, DDS",
-                specialty: "Cosmetic Dentistry",
-                categoryAnchor: "cat-dental",
-                categoryTitle: "Cosmetic Dentistry & Smile Design",
-                categoryIcon: "fa-tooth",
-                area: "Newport Beach",
-                address: "1401 Avocado Ave, Newport Beach, CA 92660",
-                phone: "(949) 555-2402",
-                website: "https://www.newportimplantdentistry.com",
-                tags: ["All-on-4 Implants", "Ceramic Crowns", "TMJ Relief"]
-            },
-            {
-                id: "dent-6",
-                name: "Laguna Ocean Breeze Dental Spa",
-                doctor: "Dr. Jessica Lin, DDS",
-                specialty: "Cosmetic Dentistry",
-                categoryAnchor: "cat-dental",
-                categoryTitle: "Cosmetic Dentistry & Smile Design",
-                categoryIcon: "fa-tooth",
-                area: "Laguna Beach",
-                address: "31800 Coast Hwy, Laguna Beach, CA 92651",
-                phone: "(949) 555-2403",
-                website: "https://www.lagunadentalspa.com",
-                tags: ["Holistic Dentistry", "Invisalign First", "Opalescence Whitening"]
-            },
-
-            // --- HAIR RESTORATION & TRICHOLOGY ---
-            {
-                id: "hair-bosley",
-                name: "Bosley Hair Restoration Center",
-                doctor: "Bosley Medical Group Physicians",
-                specialty: "Hair Restoration",
-                categoryAnchor: "cat-hair",
-                categoryTitle: "Hair Restoration & Scalp Health",
-                categoryIcon: "fa-scissors",
-                area: "Newport Beach",
-                address: "4100 MacArthur Blvd, Suite 300, Newport Beach, CA 92660",
-                phone: "(800) 510-7068",
-                website: "https://www.bosley.com",
-                tags: ["FUE Hair Transplant", "FUT Hair Restoration", "SMP", "PRP Therapy"],
-                featured: true
-            },
-            {
-                id: "hair-club",
-                name: "Hair Club for Men & Women",
-                doctor: "Hair Club Newport Beach Specialists",
-                specialty: "Hair Restoration",
-                categoryAnchor: "cat-hair",
-                categoryTitle: "Hair Restoration & Scalp Health",
-                categoryIcon: "fa-scissors",
-                area: "Newport Beach",
-                address: "5000 Birch St, West Tower, Suite 400, Newport Beach, CA 92660",
-                phone: "(800) 269-7389",
-                website: "https://www.hairclub.com",
-                tags: ["XStrands", "EXT Hair Therapy", "RestorInk SMP", "Non-Surgical Solutions"],
-                featured: true
-            },
-            {
-                id: "hair-1",
-                name: "Orange County Coastal Hair Restoration",
-                doctor: "Dr. Marcus Vance, MD",
-                specialty: "Hair Restoration",
-                categoryAnchor: "cat-hair",
-                categoryTitle: "Hair Restoration & Scalp Health",
-                categoryIcon: "fa-scissors",
-                area: "Corona del Mar",
-                address: "3100 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-0189",
-                website: "https://www.ochairrestoration.com",
-                tags: ["FUE Hair Transplant", "PRP Scalp Therapy", "Neograft", "Beard Restoration"]
-            },
-            {
-                id: "hair-2",
-                name: "Laguna Beach Hair Clinic & Trichology",
-                doctor: "Dr. Sarah Lin, MD",
-                specialty: "Hair Restoration",
-                categoryAnchor: "cat-hair",
-                categoryTitle: "Hair Restoration & Scalp Health",
-                categoryIcon: "fa-scissors",
-                area: "Laguna Beach",
-                address: "330 Park Ave, Laguna Beach, CA 92651",
-                phone: "(949) 555-0233",
-                website: "https://www.lagunahairclinic.com",
-                tags: ["Hair Transplants", "PRP Therapy", "Scalp Micropigmentation"]
-            },
-            {
-                id: "hair-3",
-                name: "Newport Hair & Aesthetics Institute",
-                doctor: "Dr. Alan Mercer, MD",
-                specialty: "Hair Restoration",
-                categoryAnchor: "cat-hair",
-                categoryTitle: "Hair Restoration & Scalp Health",
-                categoryIcon: "fa-scissors",
-                area: "Newport Beach",
-                address: "20072 S Birch St, Newport Beach, CA 92660",
-                phone: "(949) 555-0611",
-                website: "https://www.newporthairinstitute.com",
-                tags: ["ARTAS Robotic FUE", "Female Hair Thinning", "Exosome Scalp Therapy"]
-            },
-            {
-                id: "hair-4",
-                name: "Pacific Coast Hair Regrowth Center",
-                doctor: "Dr. David Sterling, MD",
-                specialty: "Hair Restoration",
-                categoryAnchor: "cat-hair",
-                categoryTitle: "Hair Restoration & Scalp Health",
-                categoryIcon: "fa-scissors",
-                area: "Corona del Mar",
-                address: "2801 East Coast Hwy, Corona del Mar, CA 92625",
-                phone: "(949) 555-0722",
-                website: "https://www.pchhairrestoration.com",
-                tags: ["Low-Level Laser", "Eyebrow Transplants", "Follicular Unit Strips"]
-            }
-        ];
-
-        // State Management
-        let selectedArea = 'all';
-
-        // Categorized Layout Renderer (Reordered for Luxury Brand Image)
-        function renderDirectory() {
-            const container = document.getElementById('categorizedListings');
-            if (!container) return;
-            container.innerHTML = '';
-
-            // Grouping by categories with Plastic Surgery & Dermatology at the top
-            const categories = [
-                {
-                    anchor: "cat-surgery",
-                    title: "Plastic & Cosmetic Surgery",
-                    subtitle: "Board-certified plastic surgeons specializing in facial, nasal, and body contouring procedures",
-                    icon: "fa-user-doctor"
-                },
-                {
-                    anchor: "cat-derm",
-                    title: "Dermatology & Medical Spas",
-                    subtitle: "Advanced aesthetic skin care, laser resurfacing, injectables, and medical dermatology",
-                    icon: "fa-sparkles"
-                },
-                {
-                    anchor: "cat-concierge",
-                    title: "Concierge Medicine & Longevity",
-                    subtitle: "Direct primary care, executive health evaluations, and anti-aging medicine",
-                    icon: "fa-heart-pulse"
-                },
-                {
-                    anchor: "cat-dental",
-                    title: "Cosmetic Dentistry & Smile Design",
-                    subtitle: "Porcelain veneers, dental implants, smile makeovers, and full reconstructive care",
-                    icon: "fa-tooth"
-                },
-                {
-                    anchor: "cat-hair",
-                    title: "Hair Restoration & Scalp Health",
-                    subtitle: "FUE, PRP scalp therapy, robotic hair transplants, Bosley, Hair Club, and trichology centers",
-                    icon: "fa-scissors"
-                }
-            ];
-
-            let totalMatches = 0;
-
-            categories.forEach(cat => {
-                // Filter docs belonging to this category AND matching selected area
-                const matches = doctorsData.filter(doc => {
-                    const matchCategory = doc.categoryAnchor === cat.anchor;
-                    const matchArea = (selectedArea === 'all') || (doc.area === selectedArea);
-                    return matchCategory && matchArea;
-                });
-
-                if (matches.length === 0) return; // Hide empty categories under regional filter
-                totalMatches += matches.length;
-
-                // Category Section Block
-                const categorySection = document.createElement('section');
-                categorySection.id = cat.anchor;
-                categorySection.className = "scroll-mt-28 space-y-6";
-
-                // Section Title Banner
-                categorySection.innerHTML = `
-                    <div class="border-b-2 border-coastal-900/10 pb-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-coastal-900 text-sand-500 flex items-center justify-center text-lg shadow-sm">
-                                <i class="fa-solid ${cat.icon}"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-2xl font-extrabold text-slate-900">${cat.title}</h3>
-                                <p class="text-xs text-slate-500 font-medium">${cat.subtitle}</p>
-                            </div>
-                        </div>
-                        <span class="text-xs font-bold text-coastal-800 bg-coastal-50 border border-coastal-100 px-3 py-1 rounded-full">
-                            ${matches.length} ${matches.length === 1 ? 'Practice' : 'Practices'} Listed
-                        </span>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        ${matches.map(doc => {
-                            let areaBadgeClass = "bg-coastal-100 text-coastal-800 border-coastal-200";
-                            if(doc.area === 'Corona del Mar') areaBadgeClass = "bg-amber-100 text-amber-900 border-amber-300";
-                            if(doc.area === 'Laguna Beach') areaBadgeClass = "bg-emerald-100 text-emerald-900 border-emerald-300";
-
-                            return `
-                                <div class="bg-white rounded-2xl border ${doc.featured ? 'border-sand-500 ring-2 ring-sand-500/20' : 'border-slate-200'} p-6 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 relative overflow-hidden group">
-                                    
-                                    ${doc.featured ? `
-                                        <div class="absolute top-0 right-0 bg-sand-500 text-slate-900 font-extrabold text-[9px] uppercase tracking-wider px-3 py-1 rounded-bl-xl shadow-sm">
-                                            Featured Practice
-                                        </div>
-                                    ` : ''}
-
-                                    <div>
-                                        <div class="flex items-center gap-2 mb-3">
-                                            <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border ${areaBadgeClass}">
-                                                <i class="fa-solid fa-location-dot mr-1"></i>${doc.area}
-                                            </span>
-                                        </div>
-
-                                        <h4 class="text-lg font-bold text-slate-900 leading-snug mb-1 group-hover:text-coastal-900 transition">${doc.name}</h4>
-                                        <p class="text-xs font-semibold text-coastal-800 mb-3">${doc.doctor}</p>
-                                        
-                                        <p class="text-xs text-slate-500 mb-4 flex items-start gap-2">
-                                            <i class="fa-solid fa-map-pin text-slate-400 mt-0.5"></i>
-                                            <span>${doc.address}</span>
-                                        </p>
-
-                                        <!-- Specialty Procedure Tags -->
-                                        <div class="flex flex-wrap gap-1.5 mb-6">
-                                            ${doc.tags.map(tag => `<span class="bg-slate-100 border border-slate-200/80 text-slate-600 text-[10px] px-2 py-0.5 rounded-md font-medium">${tag}</span>`).join('')}
-                                        </div>
-                                    </div>
-
-                                    <div class="pt-4 border-t border-slate-100 flex flex-col gap-2.5">
-                                        <!-- Direct Phone Call Button -->
-                                        <a href="tel:${doc.phone.replace(/[^0-9]/g, '')}" class="w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold py-2.5 px-3 rounded-xl transition flex items-center justify-center gap-2">
-                                            <i class="fa-solid fa-phone text-coastal-600"></i>
-                                            <span>${doc.phone}</span>
-                                        </a>
-
-                                        <!-- Direct Outbound Website Link -->
-                                        <a href="${doc.website}" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-coastal-900 hover:bg-coastal-800 text-white text-xs font-semibold py-2.5 px-3 rounded-xl transition shadow-sm flex items-center justify-center gap-2">
-                                            <span>Visit Official Practice Site</span>
-                                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-sand-500"></i>
-                                        </a>
-                                    </div>
-                                </div>
-                            `;
-                        }).join('')}
-                    </div>
-                `;
-
-                container.appendChild(categorySection);
-            });
-
-            if (totalMatches === 0) {
-                container.innerHTML = `
-                    <div class="text-center py-16 bg-white rounded-2xl border border-slate-200">
-                        <i class="fa-solid fa-building-circle-xmark text-4xl text-slate-300 mb-3 block"></i>
-                        <h4 class="text-lg font-bold text-slate-800">No practices found in this specific area</h4>
-                        <p class="text-xs text-slate-500 mb-4">Try selecting "All Regions" to see full coastal listings.</p>
-                        <button onclick="resetRegionFilter()" class="bg-coastal-900 text-white text-xs font-semibold px-4 py-2 rounded-lg">Reset Filter</button>
-                    </div>
-                `;
-            }
-        }
-
-        function resetRegionFilter() {
-            selectedArea = 'all';
-            document.querySelectorAll('.area-btn').forEach(b => {
-                b.classList.remove('active', 'bg-coastal-900', 'text-white');
-                b.classList.add('bg-slate-100', 'text-slate-700');
-            });
-            const defaultBtn = document.querySelector('.area-btn[data-area="all"]');
-            if (defaultBtn) defaultBtn.classList.add('active', 'bg-coastal-900', 'text-white');
-            renderDirectory();
-        }
-
-        // Initialize script safely after DOM content loads
-        document.addEventListener('DOMContentLoaded', () => {
-            const yearSpan = document.getElementById('year');
-            if (yearSpan) {
-                yearSpan.textContent = new Date().getFullYear();
-            }
-
-            const areaTabs = document.getElementById('areaTabs');
-            if (areaTabs) {
-                areaTabs.addEventListener('click', (e) => {
-                    const btn = e.target.closest('.area-btn');
-                    if (!btn) return;
-
-                    document.querySelectorAll('.area-btn').forEach(b => {
-                        b.classList.remove('active', 'bg-coastal-900', 'text-white');
-                        b.classList.add('bg-slate-100', 'text-slate-700');
-                    });
-
-                    btn.classList.add('active', 'bg-coastal-900', 'text-white');
-                    btn.classList.remove('bg-slate-100', 'text-slate-700');
-
-                    selectedArea = btn.getAttribute('data-area');
-                    renderDirectory();
-                });
-            }
-
-            // Initial Directory Load
-            renderDirectory();
-        });
-    </script>
-</body>
-</html>
+<script>
+const categories = ["Plastic & Cosmetic Surgery", "Dermatology", "Medical Spas", "Cosmetic Dentistry", "Hair Restoration", "Concierge Medicine", "Longevity Medicine", "Vision & LASIK", "Physical Therapy", "Weight Management", "Women\u2019s Health", "Men\u2019s Health", "Primary Care", "Orthopedics", "Cardiology", "Neurology", "General Dentistry", "Orthodontics", "Fertility Medicine", "Urology", "Mental Health", "Sports Medicine", "Urgent Care", "Hospitals & Medical Centers"];
+const areas = ["Corona del Mar", "Newport Beach", "Newport Coast", "Laguna Beach", "Dana Point", "San Clemente", "Irvine", "Costa Mesa", "Huntington Beach", "Laguna Niguel", "Aliso Viejo", "Laguna Hills"];
+const resources = [["California license search", "https://search.dca.ca.gov/"], ["Medical Board of California", "https://www.mbc.ca.gov/"], ["Dental Board of California", "https://www.dbc.ca.gov/"], ["Board certification", "https://www.certificationmatters.org/"], ["Medicare Care Compare", "https://www.medicare.gov/care-compare/"], ["NPI Registry", "https://npiregistry.cms.hhs.gov/"], ["MedlinePlus education", "https://medlineplus.gov/"], ["FDA safety information", "https://www.fda.gov/medical-devices"], ["HealthCare.gov", "https://www.healthcare.gov/"], ["American Society of Plastic Surgeons", "https://www.plasticsurgery.org/"], ["American Academy of Dermatology", "https://www.aad.org/"], ["American Dental Association", "https://www.ada.org/"], ["Hoag provider directory", "https://www.hoag.org/"], ["UCI Health", "https://www.ucihealth.org/"], ["MemorialCare", "https://www.memorialcare.org/"]];
+const $ = id => document.getElementById(id);
+function link(text,url){const a=document.createElement('a');a.textContent=text;a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.className='block border rounded-xl p-3 text-coastal-900 font-semibold hover:bg-coastal-50';return a;}
+function maps(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
+function search(){const q=[$('query').value,$('specialty').value,$('city').value,'California'].filter(Boolean).join(' ');$('results').replaceChildren(link('Search provider locations on Google Maps',maps(q)),link('Search practice websites','https://www.google.com/search?q='+encodeURIComponent(q)),link('Search Medicare providers','https://www.medicare.gov/care-compare/'),link('Check professional licenses','https://search.dca.ca.gov/'));$('status').textContent='Choose an external search resource. Results are not independently verified by DrCDM.com.';}
+function init(){ $('year').textContent=new Date().getFullYear(); $('specialty').add(new Option('All specialties',''));categories.forEach(c=>$('specialty').add(new Option(c,c)));areas.forEach(c=>{const o=document.createElement('option');o.value=c;$('cities').append(o);const b=document.createElement('button');b.textContent=c;b.className='border rounded-xl p-2';b.onclick=()=>{$('city').value=c;search();};$('areaTabs').append(b);});
+const anchors={0:'cat-surgery',1:'cat-derm',3:'cat-dental',4:'cat-hair',5:'cat-concierge'};
+const grid=document.createElement('div');grid.className='grid md:grid-cols-2 lg:grid-cols-3 gap-6';categories.forEach((c,i)=>{const card=document.createElement('section');card.id=anchors[i]||'specialty-'+i;card.className='scroll-mt-28 bg-white border rounded-2xl p-6 shadow-sm';const h=document.createElement('h3');h.className='text-xl font-bold mb-4';h.textContent=c;const b=document.createElement('button');b.className='bg-coastal-900 text-white rounded-xl p-3 w-full';b.textContent='Explore local providers';b.onclick=()=>{$('specialty').value=c;search();$('query').scrollIntoView({block:'center'});};card.append(h,b);grid.append(card);});$('categorizedListings').append(grid);resources.forEach(r=>$('resources').append(link(...r)));
+const questions=['What are your qualifications and experience?','What are the benefits, risks and alternatives?','What costs are included and excluded?','Who provides follow-up care?','What should I expect during recovery?','How can I obtain a second opinion?'];questions.forEach(q=>{const l=document.createElement('label');l.className='block';const i=document.createElement('input');i.type='checkbox';i.className='mr-2';l.append(i,document.createTextNode(q));$('checklist').append(l);});$('daily').textContent=questions[Math.floor(Date.now()/86400000)%questions.length];$('find').onclick=search;$('reset').onclick=()=>{$('query').value='';$('specialty').value='';$('city').value='Corona del Mar';$('results').replaceChildren();$('status').textContent='';};$('gps').onclick=()=>{if(!navigator.geolocation){$('status').textContent='Location is unavailable. Enter a city or ZIP.';return;}navigator.geolocation.getCurrentPosition(p=>{const q=[$('query').value,$('specialty').value||'healthcare providers'].join(' ');$('results').replaceChildren(link('Explore providers near your location','https://www.google.com/maps/search/'+encodeURIComponent(q)+'/@'+p.coords.latitude+','+p.coords.longitude+',13z'));$('status').textContent='Map search prepared. Location is shared with the map provider when opened.';},()=>{$('status').textContent='Location unavailable. Enter a city or ZIP.';},{timeout:10000});};$('large').onclick=()=>document.body.classList.toggle('large-text');$('contrast').onclick=()=>document.body.classList.toggle('high-contrast');}
+document.addEventListener('DOMContentLoaded',init);
+</script></body></html>
